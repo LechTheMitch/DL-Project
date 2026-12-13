@@ -8,3 +8,4 @@ matplotlib
 pillow
 ipykernel
 jupyter
+gradio
