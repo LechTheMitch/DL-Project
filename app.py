@@ -156,12 +156,12 @@ with gr.Blocks(title="Arabic Character Recognition") as demo:
             with gr.Tab("Draw Character"):
 
                 sketch_input = gr.Sketchpad(
-                    label="Draw an Arabic Character",
-                    type="pil",
-                    image_mode="L",
-                    height=500,
-                    width=500
-                )
+                label="Draw an Arabic Character",
+                type="pil",
+                image_mode="RGBA",
+                height=600,
+                width=600
+            )
 
                 sketch_button = gr.Button(
                     "Recognize Character",
